@@ -8,7 +8,7 @@ debugging, and version control workflows.
 - **Course Name:** Programming Through Problem Solving (PPS)
 - **Branch / Department:** CSE(DS)/First Year (Division F)
 - **Academic Year:** 2026-2027
-- **GitHub link: https://github.com/HarshHivarkar16/PPS-Self-Learning
+- **GitHub link**: https://github.com/HarshHivarkar16/PPS-Self-Learning
 ## 📁Repository Structure
 - `assignment1_a.c` - Syntax error fixing (missing ; and & )
 - `assignment1_b.c` - Logical error fixing ( = vs >== )
